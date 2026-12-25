@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><title>Xem Hồ Sơ Thuế</title>
+<link rel="stylesheet" href="app.css"></head>
+<body>
+<header id="thanh">
+  <button id="mo" class="chinh" title="Mở tệp hồ sơ (Ctrl+O)"><svg viewBox="0 0 20 20"><path d="M2.5 15.5v-11h5l1.8 2h7.2v2M2.5 15.5l2.4-7h13.2l-2.4 7z"/></svg>Mở tệp</button>
+  <span class="cum can"><button id="pdf" title="Lưu thành PDF (Ctrl+S)"><svg viewBox="0 0 20 20"><path d="M10 3v9m-3.5-3.5L10 12l3.5-3.5M3.5 13v3.5h13V13"/></svg>Lưu PDF</button>
+  <button id="in" title="In hồ sơ (Ctrl+P)"><svg viewBox="0 0 20 20"><path d="M6 7V3h8v4M6 14H3.5V7h13v7H14M6 11.5h8V17H6z"/></svg>In</button></span>
+  <span class="cum can"><button id="nho" class="vuong" title="Thu nhỏ (Ctrl −)">−</button><button id="tl" title="Về vừa khung (Ctrl 0)">100%</button><button id="to" class="vuong" title="Phóng to (Ctrl +)">+</button></span>
+  <span class="gian"></span>
+  <button id="ky" class="can"></button>
+  <button id="mau">Mẫu biểu</button>
+</header>
+<nav id="tep"></nav>
+<nav id="muc"></nav>
+<div id="bao"></div>
+<main id="khung">
+  <section id="nha">
+    <div class="tha"><h1>Mở tệp XML từ cơ quan thuế</h1>
+      <p>Kéo thả một hoặc nhiều tệp vào đây, hoặc</p>
+      <button id="mo2" class="chinh lon">Chọn tệp XML</button>
+      <p class="nho">Tờ khai và phụ lục, thông báo, giấy nộp tiền, tra soát, đăng ký thuế, hồ sơ hoá đơn điện tử, tờ khai hải quan, hoá đơn điện tử</p></div>
+    <div id="ganday"></div>
+    <p id="bo" class="nho"></p>
+  </section>
+  <div id="trang"></div>
+</main>
+<div id="cho"><span></span>Đang đọc hồ sơ…</div>
+<dialog id="hop"></dialog>
+<div id="nhac" role="status"></div>
+<script src="app.js"></script>
+</body></html>

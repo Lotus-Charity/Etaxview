@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<HSoThueDTu xmlns="http://kekhaithue.gdt.gov.vn/TKhaiThue" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <HSoKhaiThue id="_NODE_TO_SIGN">
+    <TTinChung>
+      <TTinTKhaiThue>
+        <DLyThue>
+          <ngayKyHDDLyThue>2024-03-15</ngayKyHDDLyThue>
+          <tenDLyThue>12345</tenDLyThue>
+          <mstDLyThue>1</mstDLyThue>
+          <soHDongDLyThue>Nội dung &amp; &lt;soHDongDLyThue&gt;</soHDongDLyThue>
+          <NVienDLy>
+            <tenNVienDLyThue>1</tenNVienDLyThue>
+            <cchiHNghe>x</cchiHNghe>
+          </NVienDLy>
+        </DLyThue>
+        <TKhaiThue>
+          <KyKKhaiThue>
+            <kyKKhai>3/2026</kyKKhai>
+            <kieuKy>Q</kieuKy>
+            <kyKKhaiTuNgay>01/07/2026</kyKKhaiTuNgay>
+            <kyKKhaiDenNgay>30/09/2026</kyKKhaiDenNgay>
+          </KyKKhaiThue>
+          <tenTKhai>Tờ khai thuế giá trị gia tăng (Mẫu số 01/GTGT)</tenTKhai>
+          <loaiTKhai>C</loaiTKhai>
+          <soLan>0</soLan>
+          <ngayKy>2026-10-20</ngayKy>
+          <nguoiKy>Nguyễn Văn Mẫu</nguoiKy>
+          <DLyThue>
+            <NVienDLy>
+              <tenNVienDLyThue>12345</tenNVienDLyThue>
+              <cchiHNghe>x</cchiHNghe>
+            </NVienDLy>
+          </DLyThue>
+          <maTKhai>842</maTKhai>
+          <pbanTKhaiXML>2.8.3</pbanTKhaiXML>
+        </TKhaiThue>
+        <NNT>
+          <tenNNT>CÔNG TY TNHH THƯƠNG MẠI MẪU THỬ</tenNNT>
+          <mst>0101234567</mst>
+        </NNT>
+      </TTinTKhaiThue>
+    </TTinChung>
+    <CTieuTKhaiChinh>
+      <ten_NganhNghe>Dịch vụ, hàng hoá mẫu</ten_NganhNghe>
+      <Header>
+        <ct09>12345</ct09>
+        <ct10>0</ct10>
+        <DiaChiHDSXKDKhacTinhNDTSC>
+          <ct11a_phuongXa_ten>1</ct11a_phuongXa_ten>
+          <ct11b_quanHuyen_ten>1</ct11b_quanHuyen_ten>
+          <ct11c_tinhTP_ten>0</ct11c_tinhTP_ten>
+        </DiaChiHDSXKDKhacTinhNDTSC>
+      </Header>
+      <ct21>0</ct21>
+      <ct22>12500000</ct22>
+      <GiaTriVaThueGTGTHHDVMuaVao>
+        <ct23>845320000</ct23>
+        <ct24>78932500</ct24>
+      </GiaTriVaThueGTGTHHDVMuaVao>
+      <HangHoaDichVuNhapKhau>
+        <ct23a>1234567</ct23a>
+        <ct24a>0</ct24a>
+      </HangHoaDichVuNhapKhau>
+      <ct25>78932500</ct25>
+      <ct26>0</ct26>
+      <HHDVBRaChiuThueGTGT>
+        <ct27>1203500000</ct27>
+        <ct28>104280000</ct28>
+      </HHDVBRaChiuThueGTGT>
+      <ct29>-45000</ct29>
+      <HHDVBRaChiuTSuat5>
+        <ct30>123</ct30>
+        <ct31>1234567</ct31>
+      </HHDVBRaChiuTSuat5>
+      <HHDVBRaChiuTSuat10>
+        <ct32>1203500000</ct32>
+        <ct33>104280000</ct33>
+      </HHDVBRaChiuTSuat10>
+      <ct32a>1234567</ct32a>
+      <TongDThuVaThueGTGTHHDVBRa>
+        <ct34>1203500000</ct34>
+        <ct35>104280000</ct35>
+      </TongDThuVaThueGTGTHHDVBRa>
+      <ct36>25347500</ct36>
+      <ct37>-1500000</ct37>
+      <ct38>0</ct38>
+      <ct39a>1234567</ct39a>
+      <ct40a>12847500</ct40a>
+      <ct40b>0</ct40b>
+      <ct40>12847500</ct40>
+      <ct41>123</ct41>
+      <ct42>123</ct42>
+      <ct43>0</ct43>
+    </CTieuTKhaiChinh>
+    <PLuc>
+      <PL_NQ142_GTGT>
+        <HH_DV_MuaVaoTrongKy>
+          <BangKeTenHHDV>
+            <tenHHDVMuaVao>1</tenHHDVMuaVao>
+            <giaTriHHDVMuaVao>123</giaTriHHDVMuaVao>
+            <thueGTGTHHDV>1234567</thueGTGTHHDV>
+          </BangKeTenHHDV>
+          <BangKeTenHHDV>
+            <tenHHDVMuaVao/>
+            <giaTriHHDVMuaVao>123</giaTriHHDVMuaVao>
+            <thueGTGTHHDV>1234567</thueGTGTHHDV>
+          </BangKeTenHHDV>
+          <BangKeTenHHDV>
+            <tenHHDVMuaVao>x</tenHHDVMuaVao>
+            <giaTriHHDVMuaVao>123</giaTriHHDVMuaVao>
+            <thueGTGTHHDV>1234567</thueGTGTHHDV>
+          </BangKeTenHHDV>
+          <tongCongGiaTriHHDVMuaVao>1234567</tongCongGiaTriHHDVMuaVao>
+          <tongCongThueGTGTHHDV>0</tongCongThueGTGTHHDV>
+        </HH_DV_MuaVaoTrongKy>
+        <HH_DV_BanRaTrongKy>
+          <BangKeTenHHDV>
+            <tenHHDV/>
+            <giaTriHHDV>-45000</giaTriHHDV>
+            <thueSuatTheoQuyDinh>-45000</thueSuatTheoQuyDinh>
+            <thueSuatSauGiam>1500.75</thueSuatSauGiam>
+            <thueGTGTDuocGiam>123</thueGTGTDuocGiam>
+          </BangKeTenHHDV>
+          <BangKeTenHHDV>
+            <tenHHDV/>
+            <giaTriHHDV>-45000</giaTriHHDV>
+            <thueSuatTheoQuyDinh>-45000</thueSuatTheoQuyDinh>
+            <thueSuatSauGiam>1500.75</thueSuatSauGiam>
+            <thueGTGTDuocGiam>123</thueGTGTDuocGiam>
+          </BangKeTenHHDV>
+          <BangKeTenHHDV>
+            <tenHHDV/>
+            <giaTriHHDV>-45000</giaTriHHDV>
+            <thueSuatTheoQuyDinh>-45000</thueSuatTheoQuyDinh>
+            <thueSuatSauGiam>1500.75</thueSuatSauGiam>
+            <thueGTGTDuocGiam>123</thueGTGTDuocGiam>
+          </BangKeTenHHDV>
+          <tongCongGiaTriHHDV>1500.75</tongCongGiaTriHHDV>
+          <tongCongThueGTGTDuocGiam>-45000</tongCongThueGTGTDuocGiam>
+        </HH_DV_BanRaTrongKy>
+        <ChenhLech>
+          <ct9>-45000</ct9>
+        </ChenhLech>
+      </PL_NQ142_GTGT>
+      <PL_NQ101_GTGT>
+        <BangKeTenHHDV>
+          <tenHHDV>x</tenHHDV>
+          <giaTriHHDV>123</giaTriHHDV>
+          <thueSuatTheoQuyDinh>1234567</thueSuatTheoQuyDinh>
+          <thueSuatSauGiam>123</thueSuatSauGiam>
+          <thueGTGTDuocGiam>1234567</thueGTGTDuocGiam>
+        </BangKeTenHHDV>
+        <BangKeTenHHDV>
+          <tenHHDV/>
+          <giaTriHHDV>123</giaTriHHDV>
+          <thueSuatTheoQuyDinh>1234567</thueSuatTheoQuyDinh>
+          <thueSuatSauGiam>123</thueSuatSauGiam>
+          <thueGTGTDuocGiam>1234567</thueGTGTDuocGiam>
+        </BangKeTenHHDV>
+        <tongCongGiaTriHHDV>0</tongCongGiaTriHHDV>
+        <tongCongThueGTGTDuocGiam>-45000</tongCongThueGTGTDuocGiam>
+      </PL_NQ101_GTGT>
+    </PLuc>
+  </HSoKhaiThue>
+<CKyDTu><Signature xmlns="http://www.w3.org/2000/09/xmldsig#" Id="S1"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315#WithComments"/><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/><Reference URI="#_NODE_TO_SIGN"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><DigestValue>l6i1PkhY7XY1JwengTAwgFaCI9M7LiswvCQAOW2P/nQ=</DigestValue></Reference><Reference URI="#proid"><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><DigestValue>DZ+5CcmSSg0yCPPG7Vh6ek4ZYaUYbt1ydji80hTbyQQ=</DigestValue></Reference></SignedInfo><SignatureValue>bb2gveuXRzpKhRTyb8TIyYTbKNJoRoXOMkkmn3z8mNVCarD5f86L1pnGz/TBjnEZ
+EcGbBmy2FGn0sUwcm0oYhoqcrufqKFg840Ossmc6w8hwNkX2STgA+JnO1/R/DvFX
+sqE7WIi2xy/P7XJT/Bid5mSdzFNY3BGmj9DH32rHhaQkw0DKolwE3E+9MnJyhMfZ
+Q+nxgVadk8N0WvwKyE8SK9qGkj5bxbRBd7sYlgi9XN+8P7OhrJ9dGRue525p4GQf
+NdVSll3/isCE/CUxMPfbvCJFmoAHMfiyNfWOrES80zSkMwP84tKBFKDkImh6V+lZ
+S3tluWSlUuekNdHSwqcXIw==</SignatureValue><KeyInfo><X509Data><X509SubjectName>CN=C\C3\94NG TY TNHH TH\C6\AF\C6\A0NG M\E1\BA\A0I M\E1\BA\AAU TH\E1\BB\AC,UID=MST:0101234567,C=VN</X509SubjectName><X509Certificate>MIIDmDCCAoCgAwIBAgICEAEwDQYJKoZIhvcNAQELBQAwOjELMAkGA1UEBhMCVk4x
+DzANBgNVBAoMBkNBIFRodTEaMBgGA1UEAwwRQ0EgVGjhu60gbmdoaeG7h20wHhcN
+MjYxMjI1MDcyNjUwWhcNMjkwOTIwMDcyNjUwWjBgMQswCQYDVQQGEwJWTjEeMBwG
+CgmSJomT8ixkAQEMDk1TVDowMTAxMjM0NTY3MTEwLwYDVQQDDChDw5RORyBUWSBU
+TkhIIFRIxq/GoE5HIE3huqBJIE3huqpVIFRI4busMIIBIjANBgkqhkiG9w0BAQEF
+AAOCAQ8AMIIBCgKCAQEAooVi4cIPBtWSLDRS8kt8fudx159UCiPRJTt6w3lLpmny
+kAi6jcaXPeKej2aHoylWF+RZWoiY989v5OvOMpOetLhlxvp9E6h7J6zuBmppiZfh
+8rPer+Nz+hf/oxcZAnJM+JPYs+8plUSi+rdVvP6PH5UqPUjAqPdDDvp7UOz4HsKc
+txN1btCCF0mbjfxbfyMWTfWk7oLp7nlBxlxVkx7pOBkxe3jsHI0tUT+fJGjLOWvV
+95yZt5I7NekfO/7970qqAZtxl4sI5hmcQa+Plj94l99qZvf3p5ZmwNApdHVYQ1GE
+VdgA6zaM1em8shc+uVnUi44gTV1m1fVnWnL7xqZZxQIDAQABo4GBMH8wMgYIKwYB
+BQUHAQEEJjAkMCIGCCsGAQUFBzABhhZodHRwOi8vMTI3LjAuMC4xOjI1NjAvMAkG
+A1UdEwQCMAAwHQYDVR0OBBYEFLBT2hk6BjxT0gDse7isPBporDdYMB8GA1UdIwQY
+MBaAFCksdxeWYJWi+aJTKW9wAnI4FoSlMA0GCSqGSIb3DQEBCwUAA4IBAQAT1/vc
+fHIkf2Ayl2OX6gXkhnvyOQSu7qp9F1jnmL3eLo/wnpm89IkrQis1HQiUmyqMuL7c
+t3ns2YRUd7nsn4uQdY6+8XE+lLhoyL5Fs22e7PNFfMU/IGvyPcagS66cfYdinJlt
+60SmiBzz0czjtZhGZ0rGEuzXk1CES74xNHJUW39NsQ5wjndbQYoMjri2k9R6Kd9g
+J0yILeamyL5MZaXh1J3JdUS5xFR1EIrj/oUjtGmUCoe1AGByfGEWv4omilmTkaFY
+dqZPPSJDtg4JyyenwURqmgBrDnz6kV3xpR7Dh/pxbNiRL2cLn6NkZ0MNA68zOiwq
+4wnsRv+MxRh94L4t
+</X509Certificate></X509Data></KeyInfo><Object><SignatureProperties><SignatureProperty Id="proid" Target="#S1"><DateTimeStamp DateTime="2026-12-25T23:15:30">25/12/2026 23:15:30</DateTimeStamp></SignatureProperty></SignatureProperties></Object></Signature></CKyDTu></HSoThueDTu>
